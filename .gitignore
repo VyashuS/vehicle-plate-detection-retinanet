@@ -1,0 +1,14 @@
+# model weights and outputs
+*.pth
+*.pkl
+output*/
+*.mp4
+
+# datasets
+Dataset/
+vehicle_plate_data/
+*.zip
+
+# notebooks and python
+.ipynb_checkpoints/
+__pycache__/
