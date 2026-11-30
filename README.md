@@ -26,8 +26,8 @@ each one. This project detects vehicle registration plates in images and video.
 | AP50 | XX |
 | AP75 | XX |
 
-![Predictions](images/predictions.png)
-![Loss curve](images/loss_curve.png)
+![Inference In Ground Truth](images/gt.png)
+![Prection After Training](images/prediction.png)
 
 ## Video demo
 <https://youtu.be/ZhdwpufST4U>
