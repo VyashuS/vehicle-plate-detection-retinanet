@@ -30,7 +30,7 @@ each one. This project detects vehicle registration plates in images and video.
 ![Loss curve](images/loss_curve.png)
 
 ## Video demo
-<YouTube link>
+<https://youtu.be/ZhdwpufST4U>
 
 ## Run it
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VyashuS/vehicle-plate-detection-retinanet/blob/main/vehicle_plate_detection.ipynb)
